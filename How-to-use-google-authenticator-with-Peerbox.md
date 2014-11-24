@@ -8,10 +8,6 @@ To install it, use following command:
 
     sudo pacman -S pcf-modules-gauth
 
-To enable it, enter following command:
-
-    sudo /usr/lib/pcf/modules/pcf-gauth true
-
 Now system is configured to use google-authenticator but you still need to configure it per user.
 
     google-authenticator
@@ -27,3 +23,7 @@ However you will most likely want to use this on your mobile device so just clic
 That is it, google-authenticator is now configured.
 
 Now try to log into your Peerbox via SSH. As usual you will be prompted for your user password, but after it you will be prompted for your authentication code.
+
+To disable it, just remove pcf-modules-gauth.
+
+    sudo pacman -Rscn pcf-modules-gauth
