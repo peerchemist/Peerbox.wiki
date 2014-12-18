@@ -4,7 +4,9 @@ Google-authenticator is most popular 2FA implementation in existance, used by ma
 
 Now you can use it to add extra security to your Peerbox installation.
 
-**As of Peerbox-v0.24.2 google-authenticator is installed by default, just not activated. To activate it enter "google-authenticator" and follow the setup.**
+Note: **As of Peerbox-v0.24.2 google-authenticator is installed by default, just not activated. To activate it enter "google-authenticator" and follow the setup.**
+
+If you use older version continue with this tutorial.
 
 To install it, use following command:
 
