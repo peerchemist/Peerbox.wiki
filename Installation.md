@@ -1,7 +1,5 @@
 ## Installation
 
-First add official Peerbox repository.
-
 Open Terminal, copy paste following commands:
 
 My GPG key for verification:
